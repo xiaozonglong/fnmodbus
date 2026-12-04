@@ -37,17 +37,21 @@
 ## 安装
 
 ### fnOS（飞牛）
-1. 下载对应架构的 `.fpk` 安装包（`arm64` / `amd64`）
+1. 下载 `fnmodbus-<版本>_all.fpk` 全平台安装包（内含 arm64 + amd64 双二进制，安装时自动识别主机架构）
 2. 应用中心 → 手动安装 → 选择该 `.fpk` 文件
 
 ### Linux 独立部署
 升级包（`fnmodbus-<版本>-linux-arm5` / `linux-arm64`）可通过内置升级管理或批量升级分发。
 
-## 账户与安全
+## 默认账户
 
-- 三级角色：root（超级管理员）/ admin（管理员）/ user（只读），admin、user 默认禁用
-- 出厂默认口令见产品初始化向导，**首次登录请立即修改**
-- 支持 OTP 二次验证、登录失败锁定、会话超时
+| 账户 | 初始口令 | 角色 |
+|------|----------|------|
+| root | 首次登录强制修改 | 超级管理员（可访问插件服务） |
+| admin | 首次登录强制修改 | 管理员（默认禁用） |
+| user | 首次登录强制修改 | 普通用户只读（默认禁用） |
+
+> 首次登录会提示修改默认口令，建议立即更换。
 
 ## 界面预览
 
@@ -59,15 +63,13 @@
 
 ## 版本
 
-当前发布版本：**1.4.675**（见 [Releases](../../releases)）
+当前发布版本：**1.4.679**（见 [Releases](../../releases)）
 
 ## 作者
 
 **踏雪you坑**
 - Github: [github.com/xiaozonglong/fnmodbus](https://github.com/xiaozonglong/fnmodbus)
 - 邮箱: 330847418@qq.com
-- 点击链接加入群聊【fnmodbus交流】：https://qm.qq.com/q/o5ld3NcxUs
-<img width="1284" height="2283" alt="qrcode_1796355407602" src="https://github.com/user-attachments/assets/b3199cdc-647d-43ab-9c33-a23a1e6ed296" />
 
 ## License
 
