@@ -66,7 +66,8 @@
 **踏雪you坑**
 - Github: [github.com/xiaozonglong/fnmodbus](https://github.com/xiaozonglong/fnmodbus)
 - 邮箱: 330847418@qq.com
-<img width="284" height="355" alt="image" src="https://github.com/user-attachments/assets/704619d3-ddf8-427f-819a-3b81bc567d5f" />
+- 点击链接加入群聊【fnmodbus交流】：https://qm.qq.com/q/o5ld3NcxUs
+<img width="1284" height="2283" alt="qrcode_1796355407602" src="https://github.com/user-attachments/assets/b3199cdc-647d-43ab-9c33-a23a1e6ed296" />
 
 ## License
 
